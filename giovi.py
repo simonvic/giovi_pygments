@@ -7,7 +7,7 @@ class GioviLexer(RegexLexer):
     aliases = ['giovi']
     filenames = ['*.giovi']
 
-    _character_escape = r'\\([btnfrs"\'\\${}]|u[a-fA-F0-9]{4})'
+    _character_escape = r'\\([btnfrs"\'\\${}]|u{[a-fA-F0-9]+})'
     _interp_identifier = r'\$[a-z][a-zA-Z0-9_]*'
 
     tokens = {
